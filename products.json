@@ -1,0 +1,125 @@
+[
+  { 
+    "id": 1, 
+    "name": "Meta Glasses", 
+    "price": 379, 
+    "img": "https://i.ebayimg.com/images/g/I08AAOSwDgdlSU8c/s-l1200.jpg" 
+  },
+  { 
+    "id": 2, 
+    "name": "Jordan 4 White Thunder", 
+    "price": 337, 
+    "img": "https://commonhype.com/cdn/shop/files/whitethundergs.jpg?v=1737047247" 
+  },
+  { 
+    "id": 3, 
+    "name": "Beats Studio Pro", 
+    "price": 350, 
+    "img": "https://m.media-amazon.com/images/I/61u-OaDSfQL._UF1000,1000_QL80_.jpg" 
+  },
+  { 
+    "id": 4, 
+    "name": "Nike Tech", 
+    "price": 120, 
+    "img": "https://n-hype.com/cdn/shop/files/NikeSportswearTechFleeceWindrunnerFull-ZipHoodieLightGreyFrontLodzPolskaNHype.png?v=1716982921" 
+  },
+  { 
+    "id": 5, 
+    "name": "Fear Of God Sweatshirt", 
+    "price": 100, 
+    "img": "https://cdn-images.farfetch-contents.com/18/76/43/44/18764344_40611754_600.jpg" 
+  },
+  { 
+    "id": 6, 
+    "name": "Apple AirPods Pro 2", 
+    "price": 249, 
+    "img": "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SL1500_.jpg" 
+  },
+  { 
+    "id": 7, 
+    "name": "Apple Airpods Pro Max", 
+    "price": 500, 
+    "img": "https://m.media-amazon.com/images/I/81thV7SoLZL._UF894,1000_QL80_.jpg" 
+  },
+  { 
+    "id": 8, 
+    "name": "Jordan 3 Retro", 
+    "price": 329, 
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_jG2d4geIF5RZOVuZ_HvptXqiJAG7kMtSvVeuwt50z2SXRTu5:https://static.nike.com/a/images/w_1280,q_auto,f_auto/a634997c-102f-4fdc-b56c-267c5d410d7c/air-jordan-3-white-cement-re-imagined-dn3707-100-release-date.jpg&s" 
+  },
+  { 
+    "id": 9, 
+    "name": "Meta Quest 3 VR Headset", 
+    "price": 499, 
+    "img": "https://m.media-amazon.com/images/I/61tE7IcuLmL._AC_SL1500_.jpg" 
+  },
+
+  { 
+    "id": 12, 
+    "name": "Adidas Yeezy Slides", 
+    "price": 120, 
+    "img": "https://i.ebayimg.com/images/g/nF4AAOSwYttksD0U/s-l1200.jpg" 
+  },
+  { 
+    "id": 13, 
+    "name": "Jordan 5 Reimagned", 
+    "price": 330, 
+    "img": "https://cdn-images.farfetch-contents.com/13/03/14/16/13031416_21349351_1000.jpg" 
+  },
+  { 
+    "id": 14, 
+    "name": "Sp5der Black", 
+    "price": 750, 
+    "img": "https://cdn-images.farfetch-contents.com/28/81/30/82/28813082_58258355_600.jpg" 
+  },
+
+
+  { 
+    "id": 17, 
+    "name": "Essentials Fear of God Sweatpants", 
+    "price": 90, 
+    "img": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_01ee1a84-ebd1-4a88-ac86-64e510ad43d0.jpg?v=1707798283" 
+  },
+  { 
+    "id": 18, 
+    "name": "Yeezy Foam Runners", 
+    "price": 150, 
+    "img": "https://shopnewrepublic.com/cdn/shop/files/nr-AdidasYeezyFoamRunnerRNR_Onyx_-1.jpg?v=1737081364&width=2048" 
+  },
+  { 
+    "id": 19, 
+    "name": "Black Denim Tears", 
+    "price": 327, 
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9-_1ymzu0UsMmBl9pJC0qegwzdMoJR50_bg8XJ4HoKVeUMHw:https://cdn-images.farfetch-contents.com/22/46/90/60/22469060_52374270_1000.jpg&s" 
+  },
+  { 
+    "id": 20, 
+    "name": "GodSpeed R.O.D Hoddie", 
+    "price": 290, 
+    "img": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/110/515/704/original/1624698_01.jpg.jpeg?action=crop&width=800" 
+  },
+  { 
+    "id": 21, 
+    "name": "The North Face Puffer", 
+    "price": 250, 
+    "img": "https://i.ebayimg.com/images/g/nHkAAOSw731i0JbJ/s-l1200.jpg" 
+  },
+  { 
+    "id": 23, 
+    "name": "Hell Star Flame Hoodie", 
+    "price": 1834, 
+    "img": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/101/834/333/original/1442078_01.jpg.jpeg?action=crop&width=800" 
+  },
+  { 
+    "id": 24, 
+    "name": "Black Nike Tech", 
+    "price": 130, 
+    "img": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/100/496/856/original/1421463_01.jpg.jpeg?action=crop&width=800" 
+  },
+  { 
+    "id": 25, 
+    "name": "Gray Denim Tears", 
+    "price": 350, 
+    "img": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/093/670/099/original/1293954_01.jpg.jpeg?action=crop&width=750" 
+  }
+]

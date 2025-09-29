@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Simple Online Shop</h1>
+    <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <!-- Landing Page -->
+  <section id="landing">
+    <h2>Welcome to Our Store</h2>
+    <p>Find amazing products at the best prices!</p>
+    <button id="shopNowBtn">Shop Now</button>
+  </section>
+
+<!-- Product List -->
+<section id="shop" class="hidden">
+  <h2>Products</h2>
+  <input type="text" id="searchBox" placeholder="Search products..." />
+  <select id="sortDropdown">
+    <option value="">Sort by</option>
+    <option value="priceLowHigh">Price: Low to High</option>
+    <option value="priceHighLow">Price: High to Low</option>
+    <option value="nameAZ">Name: A–Z</option>
+  </select>
+  <div id="products" class="products"></div>
+</section>
+
+<div id="pagination" class="pagination">
+  <button id="prevPage">Previous</button>
+  <span id="pageInfo">Page 1</span>
+  <button id="nextPage">Next</button>
+</div>
+
+
+
+  <!-- Cart Sidebar -->
+  <aside id="cartSidebar" class="cart-sidebar hidden">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart">✖</button>
+    </div>
+    <div id="cart"></div>
+    <p id="total"></p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
